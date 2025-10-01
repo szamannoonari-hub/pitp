@@ -1,0 +1,10 @@
+
+temp = int(input("Enter temperature in Celsius: "))
+if temp >= 35:
+    print("Hot Day")
+elif temp >=20 or 35:
+    print("Warm Day")
+elif temp >=20 or 35:
+    print("Cool Day")
+else:
+    print("Cold Day")
